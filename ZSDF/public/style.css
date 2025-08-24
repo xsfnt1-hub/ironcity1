@@ -1,0 +1,194 @@
+/*
+    ملف التنسيق الأساسي لسيرفر Iron City
+    هذا الملف يحتوي على تنسيقات مخصصة غير متوفرة في Tailwind CSS.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Tajawal:wght@400;700&display=swap');
+
+/* تعريف متغيرات CSS لتسهيل التعديل على الألوان */
+:root {
+    --primary-blue: #0066cc; /* أزرق داكن */
+    --glow-blue: rgba(0, 102, 204, 0.5);
+    --glass-bg: rgba(18, 17, 32, 0.75);
+    --dark-bg: #121120;
+    --secondary-dark-color: #1B263B;
+    --accent-blue-color: #415A77;
+    --border-light-color: rgba(255, 255, 255, 0.1);
+}
+
+/* تنسيقات الجسم والخلفية */
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: var(--dark-bg);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    /* ضبط لون النص الافتراضي للخلفية الداكنة */
+    color: #e5e7eb; /* text-gray-200 */
+}
+
+/* تأثير الخلفية المتحركة */
+.parallax-bg {
+    background-image: url('2123.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    filter: brightness(0.7) blur(2px); /* لتغميق الصورة قليلاً */
+    animation: pan 60s linear infinite alternate;
+}
+
+@keyframes pan {
+    0% {
+        background-position: 0% 0%;
+    }
+    100% {
+        background-position: 100% 100%;
+    }
+}
+
+/* تنسيقات الشعار */
+.logo {
+    max-width: 150px;
+    height: auto;
+}
+.logo-container {
+    animation: bounce-in 1s cubic-bezier(0.68, -0.55, 0.27, 1.55) forwards;
+}
+
+/* تأثيرات الظهور للعناصر */
+@keyframes fade-in-up {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.animate-fade-in-up {
+    animation: fade-in-up 0.8s ease-out forwards;
+}
+.animate-fade-in-up.delay-100 { animation-delay: 0.1s; }
+.animate-fade-in-up.delay-200 { animation-delay: 0.2s; }
+@keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+.animate-fade-in {
+    animation: fade-in 0.8s ease-in-out forwards;
+}
+
+/* تنسيقات التبويبات (Tabs) */
+.tabs-container {
+    background-color: var(--secondary-dark-color);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+.tab-button {
+    background-color: transparent;
+    border: 1px solid var(--border-light-color);
+    color: rgba(255, 255, 255, 0.6);
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.2);
+}
+.tab-button.active {
+    background-color: var(--primary-blue);
+    color: white;
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 15px var(--glow-blue);
+}
+.tab-button:not(.active):hover {
+    background-color: rgba(0, 102, 204, 0.2);
+    color: white;
+    border-color: var(--primary-blue);
+}
+
+/* تنسيقات أقسام القوانين */
+.rule-section {
+    position: relative;
+    overflow: hidden;
+    background-color: rgba(27, 38, 59, 0.5); /* secondary-dark/50 */
+    border: 1px solid rgba(65, 90, 119, 0.2); /* border-light-color */
+    transition: all 0.5s ease-in-out;
+}
+.rule-section.active {
+    box-shadow: 0 0 25px var(--glow-blue);
+    border-color: var(--accent-blue-color);
+}
+.rule-toggle {
+    cursor: pointer;
+    user-select: none;
+}
+.rule-toggle i {
+    transition: transform 0.3s ease-in-out;
+}
+.rule-section.active .rule-toggle i {
+    transform: rotate(180deg);
+}
+.rule-content {
+    max-height: 0;
+    transition: max-height 0.5s ease-in-out;
+}
+.rule-section.active .rule-content {
+    max-height: 2000px; /* قيمة كبيرة لضمان احتواء جميع المحتوى */
+}
+.rule-content ul {
+    margin-top: 1rem;
+    padding-right: 1.5rem;
+}
+.rule-content li {
+    line-height: 1.8;
+}
+
+/* تنسيق القوائم المتداخلة */
+.rule-content ul ul {
+    list-style-type: circle; /* لتغيير شكل النقطة في القوائم الفرعية */
+    margin-top: 0.5rem;
+    padding-right: 1rem;
+}
+
+/* تنسيق العقوبة */
+.penalty {
+    font-weight: 600;
+    color: #fca5a5; /* لون أحمر فاتح للتحذير */
+    background-color: rgba(239, 68, 68, 0.1); /* خلفية شفافة */
+    padding: 1rem;
+    border-radius: 0.75rem;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    margin-top: 1.5rem;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.penalty:hover {
+    box-shadow: 0 0 10px rgba(239, 68, 68, 0.4);
+}
+
+/* خط التقسيم المتوهج */
+.glow-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--accent-blue-color), transparent);
+    box-shadow: 0 0 10px var(--glow-blue);
+    opacity: 0.6;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #1e1e2d;
+}
+::-webkit-scrollbar-thumb {
+    background-color: var(--primary-blue);
+    border-radius: 10px;
+    border: 2px solid #1e1e2d;
+}
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--accent-blue-color);
+}

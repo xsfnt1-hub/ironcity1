@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iron city</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-dark': '#0D1B2A',
+                        'secondary-dark': '#1B263B',
+                        'accent-blue': '#415A77',
+                        'glow-blue': 'rgba(65, 90, 119, 0.5)',
+                        'border-light': 'rgba(255, 255, 255, 0.1)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="text-gray-200 bg-primary-dark">
+
+    <div class="parallax-bg"></div>
+
+    <div class="min-h-screen w-full bg-black/75 backdrop-blur-sm">
+        <div class="container mx-auto px-4 py-12 md:py-20 relative z-10">
+
+            <header class="text-center mb-16 relative">
+                <div class="logo-container mb-4">
+                    <img src="x.png" alt="iron city Logo" class="logo animate-fade-in mx-auto">
+                </div>
+                <h1 class="text-3xl md:text-5xl font-extrabold text-white animate-fade-in-up">Iron City Roleplay</h1>
+                <p class="mt-2 text-lg md:text-xl text-gray-400 font-poppins animate-fade-in-up delay-100">بوابتك لعالم الجريمة المنظمة الفاخرة</p>
+            </header>
+
+            <nav class="flex justify-center mb-12 animate-fade-in-up delay-200">
+                <div class="tabs-container p-2 bg-secondary-dark rounded-full shadow-lg border border-border-light">
+                    <button class="tab-button active px-6 py-2 rounded-full font-poppins text-sm md:text-base transition-all duration-300 transform hover:scale-105" data-tab="rules">القوانين</button>
+                    <button class="tab-button px-6 py-2 rounded-full font-poppins text-sm md:text-base transition-all duration-300 transform hover:scale-105" data-tab="about">من نحن</button>
+                </div>
+            </nav>
+
+            <section id="rules-section" class="content-section">
+                <main class="content-body animate-fade-in">
+                    <div class="search-container mb-12">
+                        <input type="text" id="searchInput" placeholder="ابحث عن قانون..." class="search-input w-full md:w-1/2 mx-auto px-6 py-3 rounded-full bg-secondary-dark text-gray-300 border border-border-light focus:outline-none focus:ring-2 focus:ring-accent-blue transition-all duration-300 shadow-inner">
+                    </div>
+                    <div class="space-y-12">
+                        
+                        <!-- قوانين الحياة الجديدة (NLR) -->
+                        <div class="rule-section border border-border-light bg-secondary-dark/50 p-8 rounded-2xl shadow-xl transition-all duration-500 transform hover:shadow-2xl hover:scale-[1.01]">
+                            <h2 class="text-2xl font-bold font-poppins text-accent-blue mb-4 cursor-pointer rule-toggle flex items-center justify-between">
+                                <span class="flex-1">قانون الحياة الجديدة (NLR)</span>
+                                <i class="fas fa-chevron-down text-gray-400 transition-transform duration-300 transform"></i>
+                            </h2>
+                            <div class="rule-content overflow-hidden max-h-0 transition-max-height duration-500 ease-in-out">
+                                <ul class="list-disc pr-6 space-y-4 text-gray-300">
+                                    <li><span class="font-bold text-white">فقدان الوعي الكامل (الموت):</span> إذا ماتت شخصيتك وأُجبرت على الظهور من جديد (Respawn)، فإنك تبدأ "حياة جديدة". هذا يعني أنك تنسى تمامًا السيناريو الذي أدى إلى موتك، بما في ذلك هوية المهاجمين، والمكان، وسبب الهجوم.</li>
+                                    <li><span class="font-bold text-white">الإنعاش بواسطة المسعفين:</span> إذا تم إنعاشك من قبل طاقم الإسعاف (EMS)، فإن شخصيتك تعتبر "مصابة بجروح خطيرة" ولكنها لم تمت. في هذه الحالة، يمكنك تذكر جميع الأحداث التي وقعت قبل فقدانك للوعي.</li>
+                                    <li><span class="font-bold text-white">إبرة فقدان الذاكرة:</span> في حال حصولك على هذه الإبرة من جهة معتمدة، فإنك تفقد ذاكرتك بشكل كامل تجاه سيناريو أو عداوة معينة. يجب أن يكون استخدامها منطقياً ومبنياً على سيناريو قوي.</li>
+                                </ul>
+                                <p class="penalty mt-6">العقوبة: مخالفة هذا القانون قد تؤدي إلى حظر مؤقت أو دائم حسب تكرار المخالفة وتأثيرها على السيناريو.</p>
+                            </div>
+                        </div>
+                        <div class="glow-divider"></div>
+
+                        <!-- الباور جيمنج (PowerGaming) -->
+                        <div class="rule-section border border-border-light bg-secondary-dark/50 p-8 rounded-2xl shadow-xl transition-all duration-500 transform hover:shadow-2xl hover:scale-[1.01]">
+                            <h2 class="text-2xl font-bold font-poppins text-accent-blue mb-4 cursor-pointer rule-toggle flex items-center justify-between">
+                                <span class="flex-1">الباور جيمنج (PowerGaming)</span>
+                                <i class="fas fa-chevron-down text-gray-400 transition-transform duration-300 transform"></i>
+                            </h2>
+                            <div class="rule-content overflow-hidden max-h-0 transition-max-height duration-500 ease-in-out">
+                                <ul class="list-disc pr-6 space-y-4 text-gray-300">
+                                    <li><span class="font-bold text-white">فرض الأحداث:</span> يمنع كتابة أو تمثيل فعل يجبر شخصية أخرى على نتيجة معينة. يجب استخدام صيغة "يحاول" لإعطاء الطرف الآخر فرصة للرد.</li>
+                                    <li><span class="font-bold text-white">الأفعال الخارقة:</span> يمنع القيام بأفعال مستحيلة في الواقع، مثل النجاة من سقوط من مكان شاهق أو الهروب من الأصفاد بدون أدوات.</li>
+                                    <li><span class="font-bold text-white">استغلال ميكانيكيات اللعبة:</span> يمنع استغلال أي ميزة في برمجة اللعبة (Bug/Glitch) للحصول على أفضلية غير عادلة، مثل القفز المتكرر (Bunny Hopping).</li>
+                                </ul>
+                                <p class="penalty mt-6">العقوبة: إنذار شفوي، سجن داخل اللعبة (Admin Jail)، أو حظر مؤقت في الحالات المتكررة.</p>
+                            </div>
+                        </div>
+                        <div class="glow-divider"></div>
+
+                        <!-- الخوف على الحياة (NVL) -->
+                        <div class="rule-section border border-border-light bg-secondary-dark/50 p-8 rounded-2xl shadow-xl transition-all duration-500 transform hover:shadow-2xl hover:scale-[1.01]">
+                            <h2 class="text-2xl font-bold font-poppins text-accent-blue mb-4 cursor-pointer rule-toggle flex items-center justify-between">
+                                <span class="flex-1">الخوف على الحياة (NVL)</span>
+                                <i class="fas fa-chevron-down text-gray-400 transition-transform duration-300 transform"></i>
+                            </h2>
+                            <div class="rule-content overflow-hidden max-h-0 transition-max-height duration-500 ease-in-out">
+                                <ul class="list-disc pr-6 space-y-4 text-gray-300">
+                                    <li><span class="font-bold text-white">التهديد المباشر:</span> عندما تكون تحت تهديد سلاح من مسافة قريبة، يجب أن تمتثل لأوامر المهاجم، ولا يجب عليك سحب سلاحك أو محاولة الهرب بطريقة غير واقعية.</li>
+                                    <li><span class="font-bold text-white">الاستهانة بالخطر:</span> يمنع تجاهل الخطر المحدق بحياتك، مثل استفزاز رجل شرطة مسلح أو عصابة معروفة بخطورتها بدون سبب منطقي.</li>
+                                    <li><span class="font-bold text-white">المقاومة المنطقية:</span> يُسمح بالمقاومة فقط إذا كانت هناك فرصة واقعية للنجاة.</li>
+                                </ul>
+                                <p class="penalty mt-6">العقوبة: سجن إداري (Admin Jail) أو حظر مؤقت.</p>
+                            </div>
+                        </div>
+                        <div class="glow-divider"></div>
+
+                        <!-- الميتا جيمنج (Metagaming) -->
+                        <div class="rule-section border border-border-light bg-secondary-dark/50 p-8 rounded-2xl shadow-xl transition-all duration-500 transform hover:shadow-2xl hover:scale-[1.01]">
+                            <h2 class="text-2xl font-bold font-poppins text-accent-blue mb-4 cursor-pointer rule-toggle flex items-center justify-between">
+                                <span class="flex-1">الميتا جيمنج (Metagaming)</span>
+                                <i class="fas fa-chevron-down text-gray-400 transition-transform duration-300 transform"></i>
+                            </h2>
+                            <div class="rule-content overflow-hidden max-h-0 transition-max-height duration-500 ease-in-out">
+                                <ul class="list-disc pr-6 space-y-4 text-gray-300">
+                                    <li><span class="font-bold text-white">المصادر الخارجية:</span> يمنع منعاً باتاً استخدام معلومات من برامج خارجية مثل (Discord) أو مشاهدة بث مباشر (Stream Sniping) لمعرفة أماكن اللاعبين.</li>
+                                    <li><span class="font-bold text-white">معلومات الشخصية:</span> يجب أن تكتسب جميع معارف شخصيتك عبر التفاعل المباشر داخل اللعبة (IC - In Character).</li>
+                                </ul>
+                                <p class="penalty mt-6">العقوبة: تعتبر من أشد المخالفات، وعقوبتها قد تصل إلى الحظر الدائم من السيرفر.</p>
+                            </div>
+                        </div>
+                        <div class="glow-divider"></div>
+
+                        <!-- القتل/الدهس العشوائي (RDM/VDM) -->
+                        <div class="rule-section border border-border-light bg-secondary-dark/50 p-8 rounded-2xl shadow-xl transition-all duration-500 transform hover:shadow-2xl hover:scale-[1.01]">
+                            <h2 class="text-2xl font-bold font-poppins text-accent-blue mb-4 cursor-pointer rule-toggle flex items-center justify-between">
+                                <span class="flex-1">القتل/الدهس العشوائي (RDM/VDM)</span>
+                                <i class="fas fa-chevron-down text-gray-400 transition-transform duration-300 transform"></i>
+                            </h2>
+                            <div class="rule-content overflow-hidden max-h-0 transition-max-height duration-500 ease-in-out">
+                                <ul class="list-disc pr-6 space-y-4 text-gray-300">
+                                    <li><span class="font-bold text-white">القتل بدون سبب (RDM):</span> يمنع قتل أي لاعب دون وجود عداوة مسبقة، تهديد مباشر، أو سيناريو إجرامي واضح.</li>
+                                    <li><span class="font-bold text-white">الدهس بالمركبة (VDM):</span> يمنع استخدام المركبة كسلاح لدهس اللاعبين بشكل متعمد وعشوائي، ويُستثنى من ذلك الحالات التي تكون فيها حياتك في خطر شديد ولا يوجد طريق آخر للهروب.</li>
+                                </ul>
+                                <p class="penalty mt-6">العقوبة: سجن إداري، حظر مؤقت، وفي حال التكرار قد يؤدي إلى الحظر الدائم.</p>
+                            </div>
+                        </div>
+                        <div class="glow-divider"></div>
+
+                        <!-- القوانين العامة -->
+                        <div class="rule-section border border-border-light bg-secondary-dark/50 p-8 rounded-2xl shadow-xl transition-all duration-500 transform hover:shadow-2xl hover:scale-[1.01]">
+                            <h2 class="text-2xl font-bold font-poppins text-accent-blue mb-4 cursor-pointer rule-toggle flex items-center justify-between">
+                                <span class="flex-1">القوانين العامة</span>
+                                <i class="fas fa-chevron-down text-gray-400 transition-transform duration-300 transform"></i>
+                            </h2>
+                            <div class="rule-content overflow-hidden max-h-0 transition-max-height duration-500 ease-in-out">
+                                <ul class="list-disc pr-6 space-y-4 text-gray-300">
+                                    <li><span class="font-bold text-white">الاحترام المتبادل:</span> يمنع منعاً باتاً القذف، الشتم، التنمر، أو استخدام أي ألفاظ عنصرية أو طائفية.</li>
+                                    <li><span class="font-bold text-white">شروط العمر:</span> العمر الأدنى المسموح به للانضمام إلى السيرفر هو 17 سنة.</li>
+                                    <li><span class="font-bold text-white">هوية الشخصية:</span> يجب أن يكون اسم الشخصية واقعياً وعربياً. يمنع استخدام أسماء شخصيات مشهورة.</li>
+                                    <li><span class="font-bold text-white">القيادة الواقعية:</span> يجب القيادة بطريقة تحاكي الواقع. يمنع القيادة بسرعات جنونية في الأماكن المزدحمة بدون سبب.</li>
+                                    <li><span class="font-bold text-white">الغش واستغلال الثغرات:</span> يمنع استخدام أي برامج غش (Cheats/Hacks) أو استغلال ثغرات (Glitches).</li>
+                                    <li><span class="font-bold text-white">ممتلكات المتجر:</span> يمنع استخدام أي سيارة أو شخصية افتراضية (Custom Ped) من المتجر إلا من قبل مشتريها.</li>
+                                </ul>
+                                <p class="penalty mt-6">العقوبة: تتراوح بين الإنذار والحظر الدائم، خاصة في حالات عدم الاحترام والغش.</p>
+                            </div>
+                        </div>
+                        <div class="glow-divider"></div>
+
+                        <!-- قوانين الإجرام -->
+                        <div class="rule-section border border-border-light bg-secondary-dark/50 p-8 rounded-2xl shadow-xl transition-all duration-500 transform hover:shadow-2xl hover:scale-[1.01]">
+                            <h2 class="text-2xl font-bold font-poppins text-accent-blue mb-4 cursor-pointer rule-toggle flex items-center justify-between">
+                                <span class="flex-1">قوانين الإجرام</span>
+                                <i class="fas fa-chevron-down text-gray-400 transition-transform duration-300 transform"></i>
+                            </h2>
+                            <div class="rule-content overflow-hidden max-h-0 transition-max-height duration-500 ease-in-out">
+                                <ul class="list-disc pr-6 space-y-4 text-gray-300">
+                                    <li><span class="font-bold text-white">جودة السيناريو الإجرامي:</span> يجب أن يكون لأي عمل إجرامي (خطف، سرقة) دافع وهدف واضح. يمنع الخطف لمجرد التسلية.</li>
+                                    <li><span class="font-bold text-white">الخطف والسرقة:</span> يمنع خطف أو سرقة اللاعبين الجدد أو خطف الأشخاص في الأماكن الآمنة (المستشفيات، مراكز الشرطة).</li>
+                                    <li><span class="font-bold text-white">بناء العداوات:</span> يجب أن تكون العداوة مبنية على سبب منطقي وقوي (خلاف على نفوذ, ثأر...).</li>
+                                    <li><span class="font-bold text-white">مضايقة أجهزة الدولة:</span> يمنع ملاحقة الشرطة أو الإسعاف بدون سبب. استفزاز الشرطة لإثارة مطاردة (Cop Baiting) ممنوع.</li>
+                                </ul>
+                                <p class="penalty mt-6">العقوبة: سجن إداري أو حظر مؤقت حسب خطورة المخالفة.</p>
+                            </div>
+                        </div>
+                        <div class="glow-divider"></div>
+
+                        <!-- قوانين الشرطة -->
+                        <div class="rule-section border border-border-light bg-secondary-dark/50 p-8 rounded-2xl shadow-xl transition-all duration-500 transform hover:shadow-2xl hover:scale-[1.01]">
+                            <h2 class="text-2xl font-bold font-poppins text-accent-blue mb-4 cursor-pointer rule-toggle flex items-center justify-between">
+                                <span class="flex-1">قوانين الشرطة</span>
+                                <i class="fas fa-chevron-down text-gray-400 transition-transform duration-300 transform"></i>
+                            </h2>
+                            <div class="rule-content overflow-hidden max-h-0 transition-max-height duration-500 ease-in-out">
+                                <ul class="list-disc pr-6 space-y-4 text-gray-300">
+                                    <li><span class="font-bold text-white">النزاهة والاحترافية:</span> يمنع استغلال السلطة لتحقيق مكاسب شخصية أو للتنمر على المواطنين.</li>
+                                    <li><span class="font-bold text-white">الفساد:</span> يمنع منعاً باتاً ارتكاب أي أعمال فساد مثل تلقي الرشاوى، التستر على المجرمين، أو بيع المعدات الحكومية.</li>
+                                    <li><span class="font-bold text-white">استخدام القوة:</span> لا يتم استخدام القوة إلا عند الضرورة القصوى ووفقاً للقانون. السلاح هو الملاذ الأخير.</li>
+                                    <li><span class="font-bold text-white">سرية المعلومات:</span> يجب الحفاظ على سرية المعلومات الأمنية وعدم مشاركتها مع أي طرف غير مصرح له.</li>
+                                </ul>
+                                <p class="penalty mt-6">العقوبة: الفصل من القطاع، سحب الممتلكات الحكومية، وقد تصل إلى الحظر الدائم.</p>
+                            </div>
+                        </div>
+                        <div class="glow-divider"></div>
+                        
+                        <!-- قوانين الإسعاف -->
+                        <div class="rule-section border border-border-light bg-secondary-dark/50 p-8 rounded-2xl shadow-xl transition-all duration-500 transform hover:shadow-2xl hover:scale-[1.01]">
+                            <h2 class="text-2xl font-bold font-poppins text-accent-blue mb-4 cursor-pointer rule-toggle flex items-center justify-between">
+                                <span class="flex-1">قوانين الإسعاف</span>
+                                <i class="fas fa-chevron-down text-gray-400 transition-transform duration-300 transform"></i>
+                            </h2>
+                            <div class="rule-content overflow-hidden max-h-0 transition-max-height duration-500 ease-in-out">
+                                <ul class="list-disc pr-6 space-y-4 text-gray-300">
+                                    <li><span class="font-bold text-white">الحياد التام:</span> المسعف شخصية محايدة. يمنع عليه الانحياز لأي طرف، أو المشاركة في أي نشاط إجرامي.</li>
+                                    <li><span class="font-bold text-white">حظر الأسلحة:</span> يمنع على المسعف حيازة أو استخدام أي نوع من الأسلحة أثناء تأدية واجبه أو خارجه.</li>
+                                    <li><span class="font-bold text-white">السلامة أولاً:</span> يمنع التوجه إلى مواقع إطلاق النار النشطة إلا بعد تأمينها من قبل الشرطة.</li>
+                                    <li><span class="font-bold text-white">استخدام الموارد:</span> يمنع استخدام مركبات ومعدات الإسعاف لأي أغراض شخصية.</li>
+                                </ul>
+                                <p class="penalty mt-6">العقوبة: الفصل من القطاع الطبي، وقد يتم تطبيق عقوبات إدارية أخرى حسب المخالفة.</p>
+                            </div>
+                        </div>
+                        <div class="glow-divider"></div>
+
+                        <!-- قوانين وزارة العدل -->
+                        <div class="rule-section border border-border-light bg-secondary-dark/50 p-8 rounded-2xl shadow-xl transition-all duration-500 transform hover:shadow-2xl hover:scale-[1.01]">
+                            <h2 class="text-2xl font-bold font-poppins text-accent-blue mb-4 cursor-pointer rule-toggle flex items-center justify-between">
+                                <span class="flex-1">قوانين وزارة العدل</span>
+                                <i class="fas fa-chevron-down text-gray-400 transition-transform duration-300 transform"></i>
+                            </h2>
+                            <div class="rule-content overflow-hidden max-h-0 transition-max-height duration-500 ease-in-out">
+                                <ul class="list-disc pr-6 space-y-4 text-gray-300">
+                                    <li><span class="font-bold text-white">الرتب الخاصة لوزارة العدل:</span> قاضي، مدعي عام، محامي.</li>
+                                    <li><span class="font-bold text-white">تقدير مكانة الموظف:</span> يجب على المواطن تقدير مكانة الموظف للمنتسب لوزارة العدل بمن فيها المحامين.</li>
+                                    <li><span class="font-bold text-white">رخصة للمحامين:</span> هي وثيقة قانونية تتيح للمحامي ممارسة مهنة المحاماة وتمثيل الأفراد أو الجهات أمام المحاكم.</li>
+                                    <li>
+                                        <span class="font-bold text-white">توكيل محامي:</span>
+                                        <ul class="list-disc pr-6 mt-2 font-normal text-gray-400">
+                                            <li>للمواطن يحق له توكيل محامي خاص للأمور التجارية أو الخاصة.</li>
+                                            <li>للمواطن يحق له توكيل محامي لقضية قائمة له أو عليه.</li>
+                                            <li>يجب وجود إثبات ورقي موقع من مكتب المحامين عند طلب محامٍ في زنزانات المركز.</li>
+                                            <li>يوجد وقت محدد للتحدث مع المحامي داخل غرفة التحقيق، ولا يحق للعسكري التنصت.</li>
+                                            <li>لا يحق للمحامي رفض سجن الموكل، ويحق له زيارته في السجن المركزي.</li>
+                                            <li>لا يحق للمواطن طلب محامي إذا كانت القضية تمت بالجرم المشهود.</li>
+                                            <li>للمواطن الذي تعرض للظلم يمكنه رفع دعوى وتوكيل محامٍ بعد انقضاء مدة محكوميته.</li>
+                                        </ul>
+                                    </li>
+                                    <li><span class="font-bold text-white">القاضي والمدعي العام:</span> هم شخصيات اعتبارية يتمتع القاضي بحصانة قانونية.</li>
+                                    <li><span class="font-bold text-white">خطف القاضي والمدعي العام:</span> تعد مساءلة قانونية وعقوبتها تصل إلى الإعدام أو السجن المؤبد.</li>
+                                    <li><span class="font-bold text-white">خطف المحامي:</span> يحق خطف المحامي للتفاوض في السرقات، ويحق له طلب جلسة قضائية لمحاكمة الخاطفين.</li>
+                                    <li>
+                                        <span class="font-bold text-white">حضور جلسات المحكمة:</span>
+                                        <ul class="list-disc pr-6 mt-2 font-normal text-gray-400">
+                                            <li>ممنوع دخول قاعة المحكمة إذا كانت الجلسة مغلقة.</li>
+                                            <li>ممنوع دخول القاعة بسلاح ناري أو أبيض في الجلسات المفتوحة.</li>
+                                            <li>يُسمح بدخول المواطنين بالزي الرسمي فقط.</li>
+                                            <li>يجب الالتزام بالهدوء والصمت داخل القاعة.</li>
+                                        </ul>
+                                    </li>
+                                    <li><span class="font-bold text-white">الطلبات العسكرية:</span> يحق لضباط المركز طلب أمر مداهمة وتفتيش ممتلكات خاصة من المحكمة في حالات معينة (خطف عسكري، سرقة عتاد، إرهاب، تجارة ممنوعات، تشهير).</li>
+                                    <li>
+                                        <span class="font-bold text-white">الطلبات التجارية والمدنية:</span>
+                                        <ul class="list-disc pr-6 mt-2 font-normal text-gray-400">
+                                            <li>يجب استخراج سجل تجاري لأي تجارة.</li>
+                                            <li>يجب على التاجر توكيل محامي للأمور الإدارية والقانونية.</li>
+                                            <li>تفرض ضريبة تجارية على الشركات والأفراد.</li>
+                                            <li>يحق للمواطن طلب شهادة عدم ممانعة وحذف سجل جنائي بعد 30 يوماً من آخر قضية.</li>
+                                            <li>لا يحق طلب حذف السجل الجنائي في قضايا سرقة البنوك أو الإرهاب أو التحريض.</li>
+                                            <li>يحق للمواطن طلب شهادة حسن سيرة وسلوك.</li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                                <p class="penalty mt-6">العقوبة: تختلف العقوبات حسب نوع وخطورة المخالفة.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </main>
+            </section>
+
+            <section id="about-section" class="content-section hidden">
+                <main class="content-body animate-fade-in">
+                    <h2 class="text-3xl font-bold font-poppins text-accent-blue mb-6">من نحن</h2>
+                    <p class="text-lg text-gray-400">
+                        سيرفر <span class="font-poppins font-bold text-accent-blue">iron city</span> هو مجتمع افتراضي متكامل يجمع بين محبي ألعاب الأدوار (Roleplay).
+                    </p>
+                    <p class="mt-4 text-lg text-gray-400">
+                        نحن نسعى لتوفير بيئة واقعية وممتعة، حيث يمكن للاعبين تجسيد شخصياتهم بحرية في عالم مفتوح مليء بالفرص والتحديات. من خلال قوانيننا المنظمة ونظامنا الصارم، نضمن تجربة لعب عادلة ومثيرة للجميع.
+                    </p>
+                </main>
+            </section>
+
+            <footer class="text-center mt-20 pt-8 border-t border-border-light">
+                <p class="text-gray-400">&copy; جميع الحقوق محفوظة لسيرفر <span class="font-poppins font-bold text-accent-blue">iron city</span> 2025</p>
+            </footer>
+        </div>
+    </div>
+
+    <button id="scrollTopBtn" class="fixed bottom-6 left-6 w-14 h-14 rounded-full bg-blue-500/80 text-white text-2xl flex items-center justify-center shadow-lg backdrop-blur-sm transition-all duration-300 opacity-0 pointer-events-none transform hover:scale-110">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    <script src="script.js"></script>
+</body>
+
+</html>
